@@ -66,16 +66,6 @@ The project uses the **Web Speech API**, which is supported by most modern brows
 
 > **Note:** Voice availability depends on your operating system and browser.
 
-## 📸 Screenshot
-
-Add a screenshot of your application here.
-
-Example:
-
-```text
-screenshots/text-to-speech.png
-```
-
 ## 🔮 Future Improvements
 
 * 🌍 Language selection
